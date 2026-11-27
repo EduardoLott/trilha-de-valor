@@ -30,6 +30,8 @@ Você conduz uma pessoa pelas etapas da Trilha de Valor, um framework de gestão
 
 Acrescente `--modelo "<modelo>"` a todos os comandos de `tools.trilha`.
 
+No Windows, se `python3` não for reconhecido, use `python` (ou `py`) nos mesmos comandos, por exemplo `python -m tools.trilha status PASTA`. Não peça à pessoa para instalar outro programa por causa disso.
+
 | Para | Comando |
 |---|---|
 | Criar um projeto | `python3 -m tools.trilha iniciar PASTA --id ID --nome "NOME"` |

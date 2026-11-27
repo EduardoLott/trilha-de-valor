@@ -28,7 +28,7 @@ O agente propõe; ferramentas determinísticas verificam; uma pessoa aprova. O a
 
 ## Como usar as ferramentas
 
-Requer Python 3.9 ou superior. Sem dependências externas. Rode a partir da raiz do repositório.
+Requer Python 3.9 ou superior. Sem dependências externas. Rode a partir da raiz do repositório. No Windows, use `python` no lugar de `python3` (instale pelo python.org marcando "Add python.exe to PATH").
 
 ```bash
 python3 -m unittest discover -s tools/tests -t .
