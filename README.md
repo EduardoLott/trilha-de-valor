@@ -6,6 +6,8 @@ Parte de um trabalho de conclusão de MBA em Gerenciamento de Projetos, de Eduar
 
 ## Como começar (passo a passo, sem precisar programar)
 
+**Prefere ver?** Há um vídeo tutorial de cerca de três minutos, com legendas, que mostra a configuração do download até a primeira conversa: [youtu.be/qrHQhhGkIrE](https://youtu.be/qrHQhhGkIrE).
+
 **Você vai precisar de:**
 - um computador com Windows 10 ou 11, ou com macOS;
 - uma conta no Claude com plano pago (Pro, Max, Team ou Enterprise). O plano gratuito não inclui o Claude Code, que é onde o assistente funciona;
