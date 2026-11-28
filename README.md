@@ -4,6 +4,43 @@ Assistente de IA que conduz um projeto pelas quatro etapas da Trilha de Valor (D
 
 Parte de um trabalho de conclusão de MBA em Gerenciamento de Projetos, de Eduardo Lott e Marilene Lima (método Design Science Research).
 
+## Como começar (passo a passo, sem precisar programar)
+
+**Você vai precisar de:**
+- um computador com Windows 10 ou 11, ou com macOS;
+- uma conta no Claude com plano pago (Pro, Max, Team ou Enterprise). O plano gratuito não inclui o Claude Code, que é onde o assistente funciona;
+- cerca de 15 minutos.
+
+**1. Baixe os arquivos.** Nesta página, clique no botão verde **Code** e depois em **Download ZIP**.
+
+**2. Descompacte.**
+- No Windows: abra a pasta Downloads, clique com o botão direito no arquivo `trilha-de-valor-main.zip`, escolha **Extrair tudo…** e indique a pasta **Documentos**.
+- No Mac: dê dois cliques no arquivo baixado e mova a pasta criada para **Documentos**.
+
+Ao final, você terá a pasta `trilha-de-valor-main`, que contém este arquivo README.
+
+**3. Instale o Python.** É um programa gratuito que o assistente usa para fazer os cálculos.
+- No Windows: acesse [python.org/downloads](https://www.python.org/downloads/), clique em **Download Python** e abra o instalador. **Antes de clicar em "Install Now", marque a opção "Add python.exe to PATH".** Sem ela, o assistente não encontra o Python.
+- No Mac: o Python costuma já estar disponível. Se, no primeiro uso, o macOS oferecer a instalação das "ferramentas de linha de comando", aceite.
+
+**4. Instale o app do Claude.** Baixe em [claude.com/download](https://claude.com/download), instale e entre com a sua conta.
+
+**5. Abra a pasta no Claude.** No app, clique na aba **Code**, no alto da barra lateral. Confira se o ambiente está como **Local**, clique no seletor de pasta, escolha **Open folder…** e selecione `trilha-de-valor-main`.
+
+**6. Comece.** Escreva, com suas palavras, algo como *"Quero começar um projeto na Trilha de Valor"* e envie. Quando o Claude pedir autorização para executar um comando no seu computador (por exemplo, para criar a pasta do projeto ou fazer um cálculo), leia o pedido e autorize. Se o assistente perguntar se os dados do projeto são fictícios ou reais, está tudo pronto: a partir daí, ele conduz você pelas quatro etapas.
+
+**Se algo não funcionar:**
+
+| Situação | O que fazer |
+|---|---|
+| Aparece "python3 não é reconhecido" ou "Python não encontrado" (Windows) | Instale o Python como no passo 3, com a opção "Add python.exe to PATH" marcada, e depois feche e abra de novo o app do Claude |
+| Não aparece a aba **Code** no app | Atualize o app pelo [claude.com/download](https://claude.com/download) e confira se a sua conta tem plano pago |
+| O assistente não segue a Trilha de Valor | Confira se a pasta aberta é a `trilha-de-valor-main` (a que contém este README), e não a pasta de Downloads ou uma pasta dentro dela |
+
+**Antes de usar com dados reais:** a conversa é processada por um serviço externo. Use dados reais da sua empresa só se a política de uso de inteligência artificial dela permitir, e nunca dentro desta pasta: peça ao assistente para criar o projeto em uma pasta separada. Para testar, use um projeto fictício.
+
+O guia da Trilha de Valor pode ser usado sem o assistente; o assistente é um apoio opcional para conduzir as etapas, fazer as contas e registrar o que foi feito.
+
 ## Situação (17/11/2026)
 
 | Parte | Situação |
@@ -26,7 +63,7 @@ O agente propõe; ferramentas determinísticas verificam; uma pessoa aprova. O a
 - O **DAG** define a ordem das operações; nenhuma etapa avança sem verificação e aprovação.
 - O **registro de evidências** é encadeado por hash; a **auditoria** refaz os critérios de aprovação a partir dos arquivos.
 
-## Como usar as ferramentas
+## Para desenvolvedores: ferramentas por linha de comando
 
 Requer Python 3.9 ou superior. Sem dependências externas. Rode a partir da raiz do repositório. No Windows, use `python` no lugar de `python3` (instale pelo python.org marcando "Add python.exe to PATH").
 
@@ -65,9 +102,9 @@ python3 -m tools.painel projetos/exemplo-ficticio
 | `tools/comparar.py` | Compara várias execuções do mesmo caso (protocolo de robustez) |
 | `tools/apendice.py` | Gera, a partir do código, as tabelas do apêndice do guia |
 
-## Como usar o assistente
+## Como o assistente é montado
 
-Abra esta pasta no Claude Code e peça, por exemplo, "quero definir o valor de um projeto pela Trilha de Valor". As regras de comportamento estão em `CLAUDE.md`, e as skills, em `.claude/skills/`. Use apenas dados fictícios dentro do repositório.
+As regras de comportamento estão em `CLAUDE.md`, e as instruções de cada etapa (skills), em `.claude/skills/`. O Claude Code as carrega quando esta pasta é aberta. Use apenas dados fictícios dentro do repositório.
 
 ## Limites
 
